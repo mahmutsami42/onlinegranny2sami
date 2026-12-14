@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+html, body { height: 100%; background: #000; font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, sans-serif; }
+.title-font { font-family: Georgia, "Times New Roman", serif; letter-spacing: 0.04em; }
+
+.panel { background: rgba(10, 12, 16, 0.82); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 14px; backdrop-filter: blur(6px); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6); }
+.btn { border-radius: 10px; padding: 0.6rem 1rem; font-weight: 600; transition: transform 0.08s, background 0.15s, opacity 0.15s; cursor: pointer; }
+.btn:hover:not(:disabled) { transform: translateY(-1px); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.btn-primary { background: linear-gradient(180deg, #b3261e, #7d1510); color: #fff; border: 1px solid rgba(255, 120, 100, 0.5); }
+.btn-primary:hover:not(:disabled) { background: linear-gradient(180deg, #cc2f26, #8c1912); }
+.btn-ghost { background: rgba(255, 255, 255, 0.07); color: #e4e4e7; border: 1px solid rgba(255, 255, 255, 0.14); }
+.btn-ghost:hover:not(:disabled) { background: rgba(255, 255, 255, 0.14); }
+.input { width: 100%; border-radius: 10px; background: rgba(0, 0, 0, 0.55); border: 1px solid rgba(255, 255, 255, 0.18); padding: 0.55rem 0.8rem; color: #fff; outline: none; }
+.input:focus { border-color: #ef4444; box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.3); }
+
+.menu-bg { background: radial-gradient(ellipse at 50% 20%, #1b2433 0%, #0a0d14 55%, #040508 100%); overflow: hidden; }
+.menu-bg::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(100deg, rgba(150, 170, 200, 0.05) 0 2px, transparent 2px 14px); animation: rain 0.8s linear infinite; pointer-events: none; }
+@keyframes rain { from { background-position: 0 0; } to { background-position: -30px 60px; } }
+.fog-layer { position: absolute; inset: -20%; background: radial-gradient(ellipse at 30% 70%, rgba(120, 140, 170, 0.14), transparent 60%), radial-gradient(ellipse at 80% 40%, rgba(100, 120, 150, 0.1), transparent 55%); animation: drift 24s ease-in-out infinite alternate; pointer-events: none; }
+@keyframes drift { from { transform: translateX(-4%) scale(1); } to { transform: translateX(4%) scale(1.08); } }
+.glitch { position: relative; text-shadow: 0 0 18px rgba(220, 38, 38, 0.55); animation: flick 7s infinite; }
+@keyframes flick { 0%, 92%, 100% { opacity: 1; } 93% { opacity: 0.55; } 94% { opacity: 1; } 96% { opacity: 0.4; } 97% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .glitch, .fog-layer, .menu-bg::before { animation: none; } }

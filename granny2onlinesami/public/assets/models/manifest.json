@@ -1,0 +1,5 @@
+{
+  "_comment": "survivor/hunter için rigged GLB yolunu verin, ör. \"/assets/models/survivor.glb\". Klip adları: idle, walk, sneak, catch, hit, blind, interact, pickup, use, trap, hide, unhide, respawn, escape, down. null = prosedürel yedek avatar.",
+  "survivor": null,
+  "hunter": null
+}

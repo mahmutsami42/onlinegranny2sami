@@ -1,0 +1,4 @@
+{
+  "_comment": "Prosedürel sesi değiştirmek için ses türü -> dosya yolu verin (ör. \"door\": \"/assets/audio/door.ogg\"). Türler: step_wood, step_tile, step_concrete, step_carpet, step_grass, step_gravel, step_soil, step_glass, creak, door, door_creak, drop, pickup, chain, unlock, engine, alarm, trap_set, trap_snap, disarm, freeze, flash, chute, crawl, bookshelf, hide, catch, escape, fuel, hit, ping",
+  "sounds": {}
+}
